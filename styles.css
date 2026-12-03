@@ -1,0 +1,220 @@
+/* Website background and typography */
+
+body {
+  background-color: #10141C;
+  color: #E8EDF2;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.8;
+}
+
+/* Navigation bar */
+
+.navbar {
+  background-color: #0A0D12 !important;
+  border-bottom: 1px solid #293340;
+}
+
+.navbar-title {
+  color: #00E5FF !important;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* Main title */
+
+h1.title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  letter-spacing: -2px;
+  color: #FFFFFF;
+}
+
+.subtitle {
+  color: #A0ADB8;
+  font-size: 1.3rem;
+}
+
+/* Section headings */
+
+h2 {
+  color: #00E5FF;
+  font-weight: 700;
+  margin-top: 65px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #293340;
+}
+
+h3 {
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+/* Paragraphs */
+
+p {
+  font-size: 1.05rem;
+  margin-bottom: 20px;
+}
+
+/* Visualizations */
+
+.quarto-figure {
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+img, iframe {
+  border-radius: 8px;
+}
+
+/* Table of contents */
+
+#TOC {
+  font-size: 0.85rem;
+}
+
+#TOC a {
+  color: #A0ADB8;
+}
+
+#TOC a.active {
+  color: #00E5FF !important;
+}
+
+/* Links */
+
+a {
+  color: #00E5FF;
+}
+
+/* Text selection */
+
+::selection {
+  background: #00E5FF;
+  color: #10141C;
+}
+
+/* ==============================
+   MARKET SNAPSHOT DASHBOARD
+   ============================== */
+
+.market-dashboard {
+  background: #0A0D12;
+  border: 1px solid #293340;
+  border-radius: 12px;
+  padding: 30px;
+  margin: 30px 0 50px;
+}
+
+.dashboard-label {
+  color: #00E5FF;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.market-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 35px;
+}
+
+.market-card {
+  background: #10141C;
+  border: 1px solid #293340;
+  border-radius: 8px;
+  padding: 25px;
+  transition: border-color 0.2s ease;
+}
+
+.market-card:hover {
+  border-color: #00E5FF;
+}
+
+.market-number {
+  color: #00E5FF;
+  font-size: 2.5rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+
+.market-label {
+  color: #A0ADB8;
+  font-size: 0.85rem;
+  margin-top: 8px;
+}
+
+.asset-row {
+  display: flex;
+  align-items: center;
+  padding: 12px 5px;
+  border-bottom: 1px solid #293340;
+  transition: background-color 0.2s ease;
+}
+
+.asset-row:hover {
+  background-color: #161D28;
+}
+
+.ticker {
+  width: 100px;
+  flex-shrink: 0;
+  font-weight: 800;
+  font-family: monospace;
+  letter-spacing: 1px;
+}
+
+.market-footer {
+  margin-top: 25px;
+  font-size: 0.8rem;
+}
+
+.market-footer div {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 6px 0;
+}
+
+.market-footer span {
+  color: #A0ADB8;
+}
+
+.market-footer strong {
+  color: #E8EDF2;
+  text-align: right;
+  font-weight: 500;
+}
+
+/* Mobile compatibility */
+
+@media (max-width: 600px) {
+  .market-dashboard {
+    padding: 15px;
+  }
+
+  .market-card {
+    padding: 15px;
+  }
+
+  .market-number {
+    font-size: 1.8rem;
+  }
+
+  .market-label {
+    font-size: 0.75rem;
+  }
+}
+
+/* Interactive visualization styling */
+
+iframe {
+  background-color: #10141C;
+  border: none;
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+}
